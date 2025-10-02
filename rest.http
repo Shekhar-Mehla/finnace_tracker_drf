@@ -1,0 +1,31 @@
+#api for finnece tracker 
+@baseurl = http://127.0.0.1:8000/
+
+#login
+POST   {{baseurl}}/api/v1/user/login/
+Content-Type: application/json
+
+{"email":"a@a.com",
+"password":"123"}
+
+###get user
+
+GET {{baseurl}}/api/v1/user/
+Content-Type: application/application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NDUxOTE5LCJpYXQiOjE3NTkzNjU1MTksImp0aSI6ImQwZDZiYWJkZTUzMjRkYjRhMTgwZDgyOGFhM2FjYmI1IiwidXNlcl9pZCI6IjQifQ.YQJ4IFZOQXFfxwlP9i6uUFCLUq-RarayUI-E8YEDkqo
+
+
+
+###get transactions 
+GET  {{baseurl}}/api/v1/transactions/
+Content-Type: application/application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NDUxOTE5LCJpYXQiOjE3NTkzNjU1MTksImp0aSI6ImQwZDZiYWJkZTUzMjRkYjRhMTgwZDgyOGFhM2FjYmI1IiwidXNlcl9pZCI6IjQifQ.YQJ4IFZOQXFfxwlP9i6uUFCLUq-RarayUI-E8YEDkqo
+
+
+###post transactions 
+POST {{baseurl}}/api/v1/transactions/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NDUxOTE5LCJpYXQiOjE3NTkzNjU1MTksImp0aSI6ImQwZDZiYWJkZTUzMjRkYjRhMTgwZDgyOGFhM2FjYmI1IiwidXNlcl9pZCI6IjQifQ.YQJ4IFZOQXFfxwlP9i6uUFCLUq-RarayUI-E8YEDkqo
+
+
+{"name":"milk powder","type":"in","added":"2024-12-05"}
